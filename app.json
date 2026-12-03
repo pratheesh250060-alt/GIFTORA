@@ -1,4 +1,4 @@
-﻿{
+{
   "expo": {
     "name": "GIFTORA",
     "slug": "giftora",
@@ -38,8 +38,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+        "projectId": "5d8158ac-398a-4cc4-8994-dd02e7555ba4"
       }
-    }
+    },
+    "owner": "v.pratheesh"
   }
 }
